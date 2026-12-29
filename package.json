@@ -1,0 +1,8 @@
+{
+  "name": "niyaz-invitation",
+  "version": "1.0.0",
+  "description": "Niyaz-e-Imam Jafar Sadiq (A.S) animated invitation",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
